@@ -11,6 +11,9 @@ First off, you are gonna need a working NetBSD 7.0 (or -current) machine. I have
 
 `$ cd ~/ ; mkdir kernel-lua ; cd kernel-lua`  
 `$ vagrant init salazar/netbsd-amd64-current; vagrant up --provider virtualbox`  
+
+If all went well, you should now be able to `ssh` into your machine:
+
 `$ vagrant ssh`  
 
 ##### References #####
