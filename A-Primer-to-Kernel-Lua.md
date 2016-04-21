@@ -9,8 +9,8 @@ First off, you are gonna need a working NetBSD 7.0 (or -current) machine. I have
 
 2. Set up your environment
 
-`$ cd ~/ ; mkdir kernel-lua`
-`$ vagrant init salazar/netbsd-amd64-current; vagrant up --provider virtualbox`
-`$ vagrant ssh`
+`$ cd ~/ ; mkdir kernel-lua
+$ vagrant init salazar/netbsd-amd64-current; vagrant up --provider virtualbox`
+$ vagrant ssh`
 
 [1] c
