@@ -7,5 +7,10 @@ First off, you are gonna need a working NetBSD 7.0 (or -current) machine. I have
 - Debian-based GNU/Linux distros: `$ sudo apt-get install vagrant`
 - Arch Linux: `sudo pacman -S vagrant`
 
+2. Set up your environment
 
-[1] https://atlas.hashicorp.com/salazar
+`$ cd ~/ ; mkdir kernel-lua`
+`$ vagrant init salazar/netbsd-amd64-current; vagrant up --provider virtualbox`
+`$ vagrant ssh`
+
+[1] c
