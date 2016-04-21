@@ -16,6 +16,18 @@ If all went well, you should now be able to `ssh` into your machine:
 
 `$ vagrant ssh`  
 
+####Checking out the NetBSD tree####
+
+I will upload a new version of the Vagrant box we used above that comes with a patched version of kernel Lua as well as `luactl`. For now, you are gonna need to patch and compile it yourself.
+
+So, assuming you checked out the NetBSD-current tree in `/usr/src` and this repository in `~/luatests`, do
+
+`$ cd /usr/src`  
+`$ patch -p0 < ~/luatests/kernel/patches/netbsd-lua.patch`
+`$ patch -p0 < ~/luatests/kernel/patches/luactl.patch`
+
+`netbsd-lua.patch` enables 
+
 ##### References #####
 
 [1] https://atlas.hashicorp.com/salazar/
