@@ -13,4 +13,6 @@ First off, you are gonna need a working NetBSD 7.0 (or -current) machine. I have
 `$ vagrant init salazar/netbsd-amd64-current; vagrant up --provider virtualbox`  
 `$ vagrant ssh`  
 
+##### References #####
+
 [1] https://atlas.hashicorp.com/salazar/
