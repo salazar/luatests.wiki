@@ -1,6 +1,6 @@
 This tutorial will cover how to get started with NetBSD kernel Lua. Let's get right into it.
 
-I have uploaded two Vagrant boxes to Atlas; one of them with NetBSD7.0 and the other with -current (build 201604052050Z). 
+I have uploaded two Vagrant boxes [to Atlas](https://atlas.hashicorp.com/salazar); one of them with NetBSD7.0 and the other with -current (build 201604052050Z). 
 
 If you do not already have a NetBSD machine, follow 1) and 2) to get a working NetBSD Vagrant machine.
 
@@ -19,7 +19,3 @@ If you do not already have a NetBSD machine, follow 1) and 2) to get a working N
 If all went well, you should now be able to `ssh` into your machine:
 
 `$ vagrant ssh`  
-
-##### References #####
-
-[1] https://atlas.hashicorp.com/salazar/
