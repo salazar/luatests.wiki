@@ -6,8 +6,10 @@ If you do not already have a NetBSD machine, follow 1) and 2) to get a working N
 
 ####1. Install Vagrant####
 
-- Debian-based GNU/Linux distros: `$ sudo apt-get install vagrant`
-- Arch Linux: `sudo pacman -S vagrant`
+- Debian-based GNU/Linux distros
+  `$ sudo apt-get install vagrant`
+- Arch Linux
+  `$ sudo pacman -S vagrant`
 
 ####2. Set up your environment####  
 
