@@ -1,6 +1,6 @@
-Let's get right into it.
+This tutorial will cover how to get started with NetBSD kernel Lua. Let's get right into it.
 
-First off, you are gonna need a working NetBSD 7.0 (or -current) machine. I have uploaded two Vagrant boxes to Atlas -- see [1]. Below I explain how to get one of them ready to go.
+You are gonna need a working NetBSD 7.0 (or -current) machine. I have uploaded two Vagrant boxes to Atlas; one of them with NetBSD7.0 and the other with -current (build 201604052050Z). 
 
 ####Install Vagrant####
 
